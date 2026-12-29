@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="avatarTitle avatarDesc">
+  <title id="avatarTitle">Placeholder Foto Profil Pasti</title>
+  <desc id="avatarDesc">Monogram minimalis huruf P dengan latar belakang gelap dan gradasi merah</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141418" />
+      <stop offset="55%" stop-color="#0d0d11" />
+      <stop offset="100%" stop-color="#1f0a0e" />
+    </linearGradient>
+    <radialGradient id="redGlow" cx="72%" cy="28%" r="58%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.34" />
+      <stop offset="48%" stop-color="#991b1b" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0a0a0c" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d5a" />
+      <stop offset="50%" stop-color="#dc2626" />
+      <stop offset="100%" stop-color="#7f1d1d" />
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#991b1b" stop-opacity="0.45" />
+    </linearGradient>
+    <pattern id="subtleGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="400" height="400" rx="28" fill="url(#bgGrad)" />
+  <rect width="400" height="400" rx="28" fill="url(#subtleGrid)" />
+  <rect width="400" height="400" rx="28" fill="url(#redGlow)" />
+
+  <!-- Decorative subtle orbit rings -->
+  <circle cx="200" cy="186" r="118" fill="none" stroke="url(#ringGrad)" stroke-width="1.5" />
+  <circle cx="200" cy="186" r="94" fill="none" stroke="#ef4444" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="6 8" />
+
+  <!-- Minimalist silhouette badge -->
+  <circle cx="200" cy="186" r="78" fill="#131317" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.7" />
+  <text x="200" y="216" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="94" font-weight="700" fill="url(#accentGrad)" letter-spacing="-4">P</text>
+
+  <!-- Subtle bottom code indicator -->
+  <rect x="108" y="308" width="184" height="34" rx="17" fill="#141418" stroke="#ef4444" stroke-opacity="0.28" stroke-width="1" />
+  <text x="200" y="329" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" fill="#d4d4d8" letter-spacing="0.4">profile.placeholder</text>
+</svg>

@@ -1,0 +1,66 @@
+/* =========================================================
+   variables.css — Design Tokens (Dark + Red Gradient Theme)
+   ========================================================= */
+
+:root {
+  /* Surfaces */
+  --bg-base: #09090b;
+  --bg-elevated: #111116;
+  --bg-surface: rgba(20, 20, 26, 0.78);
+  --bg-surface-solid: #14141a;
+  --bg-surface-hover: rgba(28, 22, 26, 0.9);
+  --bg-header: rgba(9, 9, 11, 0.72);
+  --bg-header-scrolled: rgba(9, 9, 11, 0.9);
+
+  /* Text */
+  --text-primary: #f5f5f7;
+  --text-secondary: #b4b4c0;
+  --text-muted: #8a8a98;
+
+  /* Borders */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --border-accent: rgba(239, 68, 68, 0.38);
+
+  /* Red Gradient Palette */
+  --red-400: #ff4d5a;
+  --red-500: #ef4444;
+  --red-600: #dc2626;
+  --red-700: #b91c1c;
+  --red-900: #7f1d1d;
+  --gradient-accent: linear-gradient(135deg, #ff4d5a 0%, #dc2626 52%, #8b1111 100%);
+  --gradient-accent-soft: linear-gradient(135deg, rgba(255, 77, 90, 0.18) 0%, rgba(153, 27, 27, 0.12) 100%);
+  --gradient-border: linear-gradient(135deg, rgba(255, 77, 90, 0.65), rgba(255, 255, 255, 0.06), rgba(153, 27, 27, 0.55));
+  --shadow-glow: 0 12px 36px -10px rgba(220, 38, 38, 0.45);
+  --shadow-card: 0 18px 42px -24px rgba(0, 0, 0, 0.85);
+
+  /* Semantic */
+  --color-success: #22c55e;
+  --color-error: #ff5b69;
+
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Sizing & Spacing */
+  --container-max: 1160px;
+  --header-height: 76px;
+  --section-py: clamp(4.75rem, 8vw, 7rem);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 280ms var(--ease-out);
+  --transition-slow: 480ms var(--ease-out);
+
+  /* Z-layers */
+  --z-base: 1;
+  --z-header: 50;
+  --z-floating: 70;
+  --z-modal: 100;
+  --z-toast: 120;
+}
